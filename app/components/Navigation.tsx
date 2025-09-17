@@ -31,6 +31,8 @@ export default function Navigation() {
       </nav>
 
       <div className="pt-4 border-t border-gray-200 dark:border-dark-border-subtle">
+        {/* fallback while UserEmail is fetching getCurrentUser */}
+        {/* UserEmail is an async component */}
         <Suspense fallback={<div>loading...</div>}>
           <UserEmail />
         </Suspense>

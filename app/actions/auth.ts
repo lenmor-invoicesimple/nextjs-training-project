@@ -41,6 +41,9 @@ export type ActionResponse = {
 
 export const signIn = async (formData: FormData): Promise<ActionResponse> => {
   try {
+    // Add a small delay to simulate network latency
+    await mockDelay(700)
+
     const data = {
       email: formData.get('email') as string,
       password: formData.get('password') as string,
@@ -97,8 +100,11 @@ export const signIn = async (formData: FormData): Promise<ActionResponse> => {
 }
 
 export const signUp = async (formData: FormData) => {
-  console.log('here from the server')
+  console.log('>>> server - signup')
   try {
+    // Add a small delay to simulate network latency
+    await mockDelay(700)
+
     const data = {
       email: formData.get('email') as string,
       password: formData.get('password') as string,

@@ -44,7 +44,7 @@ export default function SignUpPage() {
       }
     }
   }, intialState)
-
+ 
   return (
     <div className="min-h-screen flex flex-col justify-center py-12 sm:px-6 lg:px-8 bg-gray-50 dark:bg-[#121212]">
       <div className="sm:mx-auto sm:w-full sm:max-w-md">
