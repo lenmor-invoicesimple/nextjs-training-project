@@ -1,3 +1,17 @@
+# Running
+
+Start
+`npm run dev`
+
+
+Drizzle studio
+
+`npm run db:studio`
+
+
+---
+
+
 # Linear Clone
 
 A project management application built with Next.js, inspired by Linear.
